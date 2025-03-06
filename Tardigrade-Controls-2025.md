@@ -9,3 +9,4 @@
 
 ## Citation:
 - https://github.com/FIRST1778/Documentation/wiki/Freezy-Drive-2017
+- https://docs.google.com/document/d/1r8RZCIm9oAW5cHPcgUnq3qsXemqGFiHNbhcKkQRrx14/edit?usp=sharing
