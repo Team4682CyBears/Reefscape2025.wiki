@@ -52,6 +52,8 @@ going to fix the images
 
 **Outcome**: Reduces human error during coral feeding.
 
+# Shuffleboard-Based Autonomous Chooser
+**Functionality**: Enables quick selection of autonomous paths without redeploying code, allowing for last-minute strategy changes.
 
 ## Citation:
 - https://github.com/FIRST1778/Documentation/wiki/Freezy-Drive-2017
