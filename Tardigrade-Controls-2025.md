@@ -3,6 +3,7 @@ going to fix the images
 <img align="right" width="20%" alt="tofs" src="https://github.com/user-attachments/assets/440985ea-2325-4af8-a246-fb082d880fbc" />
 <img align="right" width="20%" alt="tofsScetchUp" src="https://cdn.discordapp.com/attachments/1199575781970554970/1347370540536692756/Screenshot_2025-03-06_164806.png?ex=67cb9419&is=67ca4299&hm=1811be840b188ff709767b7c301963c1be0cdccb0783210302c545424bc55ddc&" />
 
+
 **Goal**: Our robot always knows where it is on the field by using odometry (based on drive motor encoders and Pigeon IMU) fused with vision updates from april tags. 
 
 **Algorithm**: 
