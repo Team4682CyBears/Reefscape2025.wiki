@@ -1,6 +1,6 @@
 # Vision fused into odometry
 going to fix the images
-<img align="right" width="20%" alt="tofsScetchUp" src="https://github.com/user-attachments/assets/ec54d1c5-67ec-4ec6-bf7d-53006516bef8" />
+<img align="right" width="40%" alt="tofsScetchUp" src="https://github.com/user-attachments/assets/ec54d1c5-67ec-4ec6-bf7d-53006516bef8" />
 
 
 **Goal**: Our robot always knows where it is on the field by using odometry (based on drive motor encoders and Pigeon IMU) fused with vision updates from april tags. 
