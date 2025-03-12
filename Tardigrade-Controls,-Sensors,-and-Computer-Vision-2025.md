@@ -12,7 +12,7 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 <br>
 
 <p align="center">
-<img width="50%" alt="image" src="https://github.com/user-attachments/assets/cfc18a38-74e1-4382-a478-18f4492a14d4" />
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/cfc18a38-74e1-4382-a478-18f4492a14d4" />
 </p>
 
 
