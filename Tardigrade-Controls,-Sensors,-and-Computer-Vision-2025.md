@@ -40,7 +40,7 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 <img width="1399" alt="image" src="https://github.com/user-attachments/assets/8ffb7ac5-171c-4284-bf5a-b5f370943fd5" />
 </p>
 
-**Figure 3:** Measurement data from ToFs, while the robot is moving back and forth across the reef. The robot starts to the left of the left branch and moves towards the right. It passes the center for the long steady ToF detection region and then senses the right branch. It stops at the branch on the next side of the reef and then it reverses the pattern back in the left direction. The two TOFS are offset by 0.5 inches side-to-side, so we can see one TOF detecting the pole before the other.
+**Figure 3:** Measurement data from ToFs, while the robot is moving back and forth across the reef. The robot starts at the left branch and moves towards the right. It moves beyond the right branch and stops in front of the next branch over (the long steady steady part in the center). Then, it reverses direction moving left and senses the right and then left poles again. The two TOFS are offset by 0.5 inches side-to-side, so we can see one TOF detecting the pole before the other.
 
 <p align="center">
 <img width="696" alt="image" src="https://github.com/user-attachments/assets/1fab9895-b4ef-4ba3-a6bd-711fa94c44e9" />
@@ -53,7 +53,7 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 **Goal:** To determine the starting position when there is no starting information about the robot's yaw. 
 
 **Challenges:**
-* AprilTag detection sometimes * has ambiguity, where multiple coordinate solutions exist for a given camera image of an AprilTag.  
+* AprilTag detection sometimes has ambiguity, where multiple coordinate solutions exist for a given camera image of an AprilTag.  
 * AprilTag estimates are more accurate in the distance estimate (x,y position) than they are in robot rotation (yaw). 
 * AprilTag detection is more accurate when seeded with a starting yaw. 
 
