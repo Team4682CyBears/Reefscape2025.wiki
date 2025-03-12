@@ -1,3 +1,7 @@
+<p align="center">
+<img width="348" alt="image" src="https://github.com/user-attachments/assets/1f9498c7-e562-4335-88bb-f67625d2c39d" />
+</p>
+
 Note: This document can be found at https://tinyurl.com/4682Controls2025 or [docs.google](https://docs.google.com/document/d/1r8RZCIm9oAW5cHPcgUnq3qsXemqGFiHNbhcKkQRrx14/edit?usp=sharing)
 
 ## Combined Vision and ToF for Reef Branch Detection 
