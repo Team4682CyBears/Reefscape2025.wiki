@@ -38,7 +38,7 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 
 **Figure 4:** Visual representation of the robot motion during test described above in figure 3.
 
-### Vision-seeded Starting Position 
+## Vision-seeded Starting Position 
 
 **Goal: **To determine the starting position when there is no starting information about the robot's yaw. 
 
@@ -77,7 +77,7 @@ We can start anywhere on the field with a view of an AprilTag while stationary. 
 
 **Figure 6:** Visual image showing how the coral is sensed in the robot’s funnel and then how it is fed into the end effector. Two ToF sensors are used to detect the coral for redundancy.
 
-### Time of Flight (ToF) testing experiment and test jig
+## Time of Flight (ToF) testing experiment and test jig
 
 **Problem: **Is the ToF sensor accurate enough to sense the branch? With the robot moving at a given speed, there is a risk that the robot drives past the reef too fast for the ToF to sense it. 
 
@@ -97,7 +97,7 @@ Experiment results: We determined that at the robot's min speed, we needed 2 red
 
 **Table 1:** Experimental data from ToF test rig. We found that test rig speeds higher than 90 RPM caused a lot of sensor misses. 
 
-### Vision Fused into Odometry
+## Vision Fused into Odometry
 
 **Goal:** Our robot always knows where it is on the field by using odometry (based on drive motor encoders and Pigeon IMU) fused with vision updates from AprilTags. 
 
@@ -113,11 +113,11 @@ Experiment results: We determined that at the robot's min speed, we needed 2 red
 
 **Figure 8:**  Photo showing the location of the Limelight vision camera placement on the front side of our robot.
 
-### Shuffleboard-based Autonomous Chooser
+## Shuffleboard-based Autonomous Chooser
 
 A shuffleboard-based autonomous chooser allows us to select which auto path the robot should follow. This eliminates the need to redeploy code to change our auto. This allows for quick last-minute auto strategy changes. 
 
-### Appendix A Tof Testing Details:
+## Appendix A Tof Testing Details:
 
 We had many challenges with getting the motor to run at a given speed. The first thing we did was figure out the minimum speed of the jig by testing at what speed the motor would not be able to produce enough force to move the PVC pipe. We also had to read motor documentation and experiment with PID settings to get the motor to spin at specific speeds. 
 
