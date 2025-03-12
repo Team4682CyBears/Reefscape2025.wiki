@@ -1,4 +1,6 @@
-Welcome to the Cybears 4682 wiki for Reefscape 2025!
+# Cybears 4682 wiki
+
+#### Welcome to the Cybears 4682 wiki for Reefscape 2025!
 
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/60aba351-c343-41e5-852f-7975d7b9515c" />
 
