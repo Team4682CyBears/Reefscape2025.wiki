@@ -1,5 +1,5 @@
 <p align="center">
-<img width="348" alt="image" src="https://github.com/user-attachments/assets/1f9498c7-e562-4335-88bb-f67625d2c39d" />
+<img width="348" alt="image" src="https://github.com/user-attachments/assets/b91ec8c9-cf2f-4523-862d-cdda4f87dbc9" />
 </p>
 
 Note: This document can be found at https://tinyurl.com/4682Controls2025 or [docs.google](https://docs.google.com/document/d/1r8RZCIm9oAW5cHPcgUnq3qsXemqGFiHNbhcKkQRrx14/edit?usp=sharing)
