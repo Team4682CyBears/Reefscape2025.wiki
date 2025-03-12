@@ -6,7 +6,7 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 
 ## Combined Vision and ToF for Reef Branch Detection 
 
-<img align="right" width="20%" alt="image" src="https://github.com/user-attachments/assets/c32188f8-4448-44f3-a9ab-0fc20bb8c7c6" />
+<img align="right" width="20%" alt="image" src="https://github.com/user-attachments/assets/5eece62f-c76d-4a88-80e2-a6bb718dd252" />
 
 **Goal:** Quickly and accurately align with the reef branch for scoring coral. 
  
