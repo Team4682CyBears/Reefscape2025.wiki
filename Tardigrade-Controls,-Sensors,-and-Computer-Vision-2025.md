@@ -37,7 +37,7 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 **Figure 2:** Time of Flight sensors located on the front of the robot used for reef branch alignment. The redundancy of a second sensor is used to ensure accuracy of reef detection.
 
 <p align="center">
-<img width="1399" alt="image" src="https://github.com/user-attachments/assets/8ffb7ac5-171c-4284-bf5a-b5f370943fd5" />
+<img width="1399" alt="image" src="https://github.com/user-attachments/assets/70b6f88e-0334-4919-a8fd-6c47391f9c8e" />
 </p>
 
 **Figure 3:** Measurement data from ToFs, while the robot is moving back and forth across the reef. The robot starts at the left branch and moves towards the right. It moves beyond the right branch and stops in front of the next branch over (the long steady steady part in the center). Then, it reverses direction moving left and senses the right and then left poles again. The two TOFS are offset by 0.5 inches side-to-side, so we can see one TOF detecting the pole before the other.
