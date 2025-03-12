@@ -2,7 +2,8 @@
 
 #### Welcome to the Cybears 4682 wiki for Reefscape 2025!
 
-<p text-align:"center">
+<p align:"center">
+
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9f443027-8947-4497-9b09-825f6730cada" />
 
 </p>
