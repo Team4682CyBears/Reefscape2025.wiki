@@ -12,7 +12,7 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 <br>
 
 <p align="center">
-<img width="40%" alt="image" src="https://github.com/user-attachments/assets/cfc18a38-74e1-4382-a478-18f4492a14d4" />
+<img width="50%" alt="image" src="https://github.com/user-attachments/assets/cfc18a38-74e1-4382-a478-18f4492a14d4" />
 </p>
 
 
@@ -26,21 +26,27 @@ Note: This document can be found at https://tinyurl.com/4682Controls2025 or [doc
 4. This command tells the robot to move towards the corresponding branch. The robot stops once ToF sensors detect the reef branch. 
 5. Immediately after alignment, the driver can initiate automated scoring or manual scoring, depending on the driver's preference.
 
+<p align="center">
 <img width="561" alt="image" src="https://github.com/user-attachments/assets/f6d552c0-1786-4eec-8e53-ff16b3641d52" />
+</p>
 
 **Figure 2:** Time of Flight sensors located on the front of the robot used for reef branch alignment. The redundancy of a second sensor is used to ensure accuracy of reef detection.
 
+<p align="center">
 <img width="1399" alt="image" src="https://github.com/user-attachments/assets/8ffb7ac5-171c-4284-bf5a-b5f370943fd5" />
+</p>
 
 **Figure 3:** Measurement data from ToFs, while the robot is moving back and forth across the reef. The robot starts to the left of the left branch and moves towards the right. It passes the center for the long steady ToF detection region and then senses the right branch. It stops at the branch on the next side of the reef and then it reverses the pattern back in the left direction. The two TOFS are offset by 0.5 inches side-to-side, so we can see one TOF detecting the pole before the other.
 
+<p align="center">
 <img width="696" alt="image" src="https://github.com/user-attachments/assets/1fab9895-b4ef-4ba3-a6bd-711fa94c44e9" />
+</p>
 
 **Figure 4:** Visual representation of the robot motion during test described above in figure 3.
 
 ## Vision-seeded Starting Position 
 
-**Goal: **To determine the starting position when there is no starting information about the robot's yaw. 
+**Goal:** To determine the starting position when there is no starting information about the robot's yaw. 
 
 **Challenges:**
 * AprilTag detection sometimes * has ambiguity, where multiple coordinate solutions exist for a given camera image of an AprilTag.  
@@ -55,7 +61,9 @@ While disabled (can assume the robot is stationary)
 4. Read the x,y coordinate estimate from the AprilTag
 5. Combine x,y with previous median yaw to get the robot starting pose. 
 
+<p align="center">
 <img width="467" alt="image" src="https://github.com/user-attachments/assets/277cb848-ceaa-44a7-8b9e-43decf338aa3" />
+</p>
 
 **Figure 5:** The Limelight provides two robot pose estimates (yellow and green rectangles) based on two different modes for April tag vision. The green pose estimate is more accurate for the robot rotation (yaw), while the yellow can be more accurate for x,y location if it is first seeded with the robot's yaw. Our algorithm uses the best of both, first getting an estimate of the robot's yaw from multiple readings of the green pose estimate (rejecting outliers using the median), seeding that estimate into the Limelight, and then reading an accurate position from the yellow pose estimate. 
 
@@ -73,13 +81,15 @@ We can start anywhere on the field with a view of an AprilTag while stationary. 
 * The robot will stop feeding the coral when the ToF sensors no longer detect the coral. This means that the coral is fed all the way into the coral, but not so far that it falls out. 
 * This automated command reduces human error when feeding coral. 
 
+<p align="center">
 <img width="432" alt="image" src="https://github.com/user-attachments/assets/6c70b759-5fa7-4ee3-a3c3-b00a7daec1fd" />
+</p>
 
 **Figure 6:** Visual image showing how the coral is sensed in the robot’s funnel and then how it is fed into the end effector. Two ToF sensors are used to detect the coral for redundancy.
 
 ## Time of Flight (ToF) testing experiment and test jig
 
-**Problem: **Is the ToF sensor accurate enough to sense the branch? With the robot moving at a given speed, there is a risk that the robot drives past the reef too fast for the ToF to sense it. 
+**Problem:** Is the ToF sensor accurate enough to sense the branch? With the robot moving at a given speed, there is a risk that the robot drives past the reef too fast for the ToF to sense it. 
 
 **Solution:** Build a test rig to test the ToF accuracy at different speeds, distances, and materials. 
 
@@ -87,13 +97,17 @@ We can start anywhere on the field with a view of an AprilTag while stationary. 
 
 **Findings:** ToF senses distance as being about 20% farther than they are, a single ToF fails to detect the branch 1/40 times at test jig speeds above 40 RPM (corresponding to robot speed of 0.48mps), two ToFs fail to detect the branch 1/80 times at speeds above test jig speed of 90 RPM  (corresponding to robot speed of 1.08mps), matte materials cause the ToF to fail or “skip” but more reflective surface have minimal impacts on ToF functionality.
 
+<p align="center">
 <img width="482" alt="image" src="https://github.com/user-attachments/assets/9dc675f9-eb77-4955-a919-71a500eb74a4" />
+</p>
 
 **Figure 7:** Left ToF test rig in CAD. Right Actual ToF test rig on our test bench. A motor spins a PVC pipe. An overhead ToF sensor (mounted underneath the green plate) detects the PVC pipe as it spins by. Code measures whether the ToF senses the PVC pipe at different motor speeds and ToF heights. 
 
 Experiment results: We determined that at the robot's min speed, we needed 2 redundant ToFs to detect the branch accurately.
 
+<p align="center">
 <img width="252" alt="image" src="https://github.com/user-attachments/assets/a54fc3aa-0603-494e-980a-fdc1318ff947" />
+</p>
 
 **Table 1:** Experimental data from ToF test rig. We found that test rig speeds higher than 90 RPM caused a lot of sensor misses. 
 
@@ -101,7 +115,7 @@ Experiment results: We determined that at the robot's min speed, we needed 2 red
 
 **Goal:** Our robot always knows where it is on the field by using odometry (based on drive motor encoders and Pigeon IMU) fused with vision updates from AprilTags. 
 
-**Our Algorithm: **While we are enabled, we continually scan for AprilTags and fuse them to the odometry using a time-compensated Kalman filter. To remove outliers, we exclude any tag reading that is >1 meter away.  
+**Our Algorithm:** While we are enabled, we continually scan for AprilTags and fuse them to the odometry using a time-compensated Kalman filter. To remove outliers, we exclude any tag reading that is >1 meter away.  
 
 **Benefits:**
 * We can recover from being bumped or from wheel slip
@@ -109,7 +123,9 @@ Experiment results: We determined that at the robot's min speed, we needed 2 red
 * We are robust to an imprecise starting robot position.
 * We are robust to minor swerve module mechanical issues. 
 
+<p align="center">
 <img width="318" alt="image" src="https://github.com/user-attachments/assets/3ca90208-cccc-4901-ba36-083e0f49492b" />
+</p>
 
 **Figure 8:**  Photo showing the location of the Limelight vision camera placement on the front side of our robot.
 
